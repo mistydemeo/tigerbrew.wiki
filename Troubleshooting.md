@@ -27,7 +27,7 @@ But really you should know what you’re doing.
 
 We’ll fix the bug; if you ticket it. In the following instructions replace *foo* with the name of the formula that failed to build.
 
-1. [Create a new ticket](https://github.com/mistydemeo/tigerbrewissues/new);
+1. [Create a new ticket](https://github.com/mistydemeo/tigerbrew/issues/new);
 2. Title it “Foo failed to build on 10.x”, where 10.x is your version of MacOS;
 3. Create a new [gist](https://gist.github.com), and add (in the same gist!) the following:
   * The output from `HOMEBREW_MAKE_JOBS=1 VERBOSE=1 brew install foo`
