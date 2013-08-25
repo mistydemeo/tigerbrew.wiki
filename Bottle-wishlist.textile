@@ -6,3 +6,5 @@
 | git | G3/G4 | Basic requirement for updating Tigerbrew |
 | qt | G3/G4 | Giant, slow to build |
 | svn | G3/G4 | Excruciatingly slow to build, errorprone even deparallelized |
+| ghostscript | G4, at least | Takes forever |
+| imagemagick | G4, at least | Takes forever |
