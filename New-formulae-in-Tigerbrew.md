@@ -2,15 +2,15 @@ In addition to the content in [Homebrew](https://github.com/mxcl/homebrew), Tige
 
 ### apple-gcc42
 
-GCC version 4.2, based on Apple's version 5553. Tiger only comes with GCC 4.0, which is too old to compile some software.
+(Leopard only.) GCC version 4.2, based on Apple's version 5553. Tiger only comes with GCC 4.0, which is too old to compile some software.
 
 ### cctools
 
-Apple's equivalent of binutils. This formula includes version 806, which is much more modern than version 622.9 which comes with Xcode 2.5.
+Apple's equivalent of binutils. This formula includes version 806, which is much more modern than version 622.9 which comes with Xcode 2.5. It's also a bit newer than the version available for Leopard.
 
 ### ld64
 
-The next-generation ld utility from Apple. This is far more modern than the version which comes with Xcode 2.5, and helps fix some builds which would fail without it.
+The next-generation ld utility from Apple. This is far more modern than the version which comes with Xcode 2.5, and helps fix some builds which would fail without it. It's also newer than the ld available for Leopard, and is necessary to build 64-bit software in Tigerbrew.
 
 ### shell_cmds
 
