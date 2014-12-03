@@ -1,12 +1,12 @@
-| *Package* | *Architectures* | *Why* |
-| boost | G3/G4 | Excruciatingly slow to build |
-| cctools | G3/G4 | Necessary to build many packages on Tiger |
-| gcc | G3/G4 | Takes 1 day+ to build even on fast machines |
-| ld64 | G3/G4 | Necessary to build many packages on Tiger |
-| git | G3/G4 | Basic requirement for updating Tigerbrew |
-| qt | G3/G4 | Giant, slow to build |
-| svn | G3/G4 | Excruciatingly slow to build, errorprone even deparallelized |
-| ghostscript | G4, at least | Takes forever |
-| imagemagick | G4, at least | Takes forever |
-| openssl | G4, at least | Takes ages and is prereq for git on Tiger |
-| curl | G4, at least | Takes ages and is prereq for git on Tiger |
+| *Package* | *Why* |
+| boost | Excruciatingly slow to build |
+| cctools | Necessary to build many packages on Tiger |
+| gcc | Takes 1 day+ to build even on fast machines |
+| ld64 | Necessary to build many packages on Tiger |
+| git | Basic requirement for updating Tigerbrew |
+| qt | Giant, slow to build |
+| svn | Excruciatingly slow to build, errorprone even deparallelized |
+| ghostscript | Takes forever |
+| imagemagick | Takes forever |
+| openssl | Takes ages and is prereq for git on Tiger |
+| curl | Takes ages and is prereq for git on Tiger |
