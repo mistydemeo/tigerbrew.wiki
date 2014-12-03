@@ -10,3 +10,5 @@
 | imagemagick | Takes forever |
 | openssl | Takes ages and is prereq for git on Tiger |
 | curl | Takes ages and is prereq for git on Tiger |
+| mplayer |
+| ffmpeg |
