@@ -2,7 +2,7 @@ In addition to the content in [Homebrew](https://github.com/mxcl/homebrew), Tige
 
 ### apple-gcc42
 
-(Leopard only.) GCC version 4.2, based on Apple's version 5553. Tiger only comes with GCC 4.0, which is too old to compile some software.
+(Tiger only.) GCC version 4.2, based on Apple's version 5553. Tiger only comes with GCC 4.0, which is too old to compile some software.
 
 ### cctools
 
