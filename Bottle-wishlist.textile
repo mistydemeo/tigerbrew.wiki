@@ -12,3 +12,4 @@
 | curl | Takes ages and is prereq for git on Tiger |
 | mplayer | |
 | ffmpeg | |
+| mpv | |
