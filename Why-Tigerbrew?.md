@@ -15,5 +15,5 @@ Neither Homebrew or Macports support running Leopard as a 64-bit system. Macport
 Tigerbrew offers an experimental 64-bit Leopard mode that works on both Intel and PowerPC, and I've committed to fixing every 64-bit issue on Leopard that I can. If you want to try, just export this in your environment:
 
 ```sh
-export HOMEBREW_LEOPARD_64_BIT=1
+export HOMEBREW_PREFER_64_BIT=1
 ```
