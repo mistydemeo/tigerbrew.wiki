@@ -1,4 +1,4 @@
-Bottles are especially helpful for Tigerberw users since build times are so slow. We generally try to provide bottles for at least G4 Tiger, and may also build bottles for other platforms. Since we use "or later" bottles, G4 bottles will also be installed for G5 users if there are no G5-native bottles. Here's the steps for creating bottles that are usable by you and other users.
+Bottles are especially helpful for Tigerbrew users since build times are so slow. We generally try to provide bottles for at least G4 Tiger, and may also build bottles for other platforms. Since we use "or later" bottles, G4 bottles will also be installed for G5 users if there are no G5-native bottles. Here's the steps for creating bottles that are usable by you and other users.
 
 0. Set `HOMEBREW_DEVELOPER=1` in your environment. This will be necessary for some of the later commands, but it's also useful in general if you're going to be doing Tigerbrew dev work.
 1. Install the formulae one at a time. (Don't let Tigerbrew install dependencies for you; this way, it's easier for you to make sure that every formula is built with the correct settings.)
